@@ -1,7 +1,7 @@
 from fastapi import FastAPI
 import mysql.connector  # pyright:ignore[reportMissingImports]
 from pydantic import BaseModel, EmailStr
-
+ 
 connection = mysql.connector.connect(
     host="localhost",
     user="root",
